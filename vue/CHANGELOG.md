@@ -1,5 +1,10 @@
 # @animateicons/vue
 
+## 0.2.1
+
+- Lucide `MedalIcon` now swings as one piece from its top edge, the ribbon and the disc together, the same as in `@animateicons/react` 0.13.1. Before, only the disc turned, so the ribbon cut into it.
+- Requires `@animateicons/vanilla` 0.2.1. No API changes.
+
 ## 0.2.0
 
 - Added 330 Lucide icon components, so there are now 1500 (999 Lucide and 501 Huge). The same set as `@animateicons/react` 0.13.0, for example `ArrowBigDownIcon`, `MonitorCheckIcon`, `MapPinPlusIcon`, `CalendarSyncIcon` and `StarHalfIcon`.

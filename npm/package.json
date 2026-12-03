@@ -1,6 +1,6 @@
 {
 	"name": "@animateicons/react",
-	"version": "0.13.0",
+	"version": "0.13.1",
 	"description": "Free, open source animated icons for React. Every animation is hand-crafted and tuned to feel smooth. Hover and imperative triggers, built on motion/react.",
 	"license": "MIT",
 	"author": "Avijit Dey",

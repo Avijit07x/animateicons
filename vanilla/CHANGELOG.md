@@ -1,5 +1,10 @@
 # @animateicons/vanilla
 
+## 0.2.1
+
+- Lucide `Medal` now swings as one piece from its top edge, the ribbon and the disc together, the same as in `@animateicons/react` 0.13.1. Before, only the disc turned, so the ribbon cut into it.
+- No API changes.
+
 ## 0.2.0
 
 - Added 330 Lucide icons, so there are now 1500 (999 Lucide and 501 Huge). The same set as `@animateicons/react` 0.13.0, for example `ArrowBigDown`, `MonitorCheck`, `MapPinPlus`, `CalendarSync` and `StarHalf`, in the `lucide` subpath and in `dist/cdn/lucide.js`.

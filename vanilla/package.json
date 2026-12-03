@@ -1,6 +1,6 @@
 {
 	"name": "@animateicons/vanilla",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"description": "Free, open source animated icons for plain JavaScript, web components and every framework. Every animation is hand-crafted and tuned to feel smooth. The same motion as @animateicons/react, with no framework needed.",
 	"license": "MIT",
 	"author": "Avijit Dey",

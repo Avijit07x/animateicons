@@ -1,5 +1,11 @@
 # @animateicons/react
 
+## 0.13.1
+
+### Patch Changes
+
+- Lucide `MedalIcon` now swings as one piece from its top edge, the ribbon and the disc together. Before, only the disc turned, so the ribbon cut into it on one side and came off it on the other. The swing is a little smaller and now takes 1.1s, the same as the bell.
+
 ## 0.13.0
 
 ### Minor Changes

@@ -1,6 +1,6 @@
 {
 	"name": "@animateicons/vue",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"description": "Free, open source animated icons for Vue 3 and Nuxt. Every animation is hand-crafted and tuned to feel smooth. The same motion as @animateicons/react, with server rendering and typed refs.",
 	"license": "MIT",
 	"author": "Avijit Dey",
