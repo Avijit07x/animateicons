@@ -84,8 +84,8 @@ const MedalIcon = forwardRef<MedalIconHandle, MedalIconProps>(
   const swingVariants: Variants = {
    normal: { rotate: 0 },
    animate: {
-    rotate: [0, 20, -14, 7, 0],
-    transition: { duration: 0.9 * duration, ease: "easeInOut" },
+    rotate: [0, 10, -7, 4, 0],
+    transition: { duration: 1.1 * duration, ease: "easeInOut" },
    },
   };
 
@@ -111,14 +111,14 @@ const MedalIcon = forwardRef<MedalIconHandle, MedalIconProps>(
       animate={controls}
       initial="normal"
      >
-      <path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15" />
-      <path d="M11 12 5.12 2.2" />
-      <path d="m13 12 5.88-9.8" />
-      <path d="M8 7h8" />
       <m.g
        variants={swingVariants}
-       style={{ transformBox: "view-box", originX: "12px", originY: "12px" }}
+       style={{ transformBox: "view-box", originX: "12px", originY: "2px" }}
       >
+       <path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15" />
+       <path d="M11 12 5.12 2.2" />
+       <path d="m13 12 5.88-9.8" />
+       <path d="M8 7h8" />
        <circle cx="12" cy="17" r="5" />
        <path d="M12 18v-2h-.5" />
       </m.g>
